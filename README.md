@@ -1,1 +1,1 @@
-This game was developed as a class project to showcase some of my ability to program in Unreal Engine. It is a funny/odd game with no serious intent. 
+This game was developed as a class project to showcase some ability to create a game in Unreal Engine. It is a satirical game with no serious intent. Play as a bodyguard and shoot chickens, rubber ducks, and enemy soldiers to survive.
