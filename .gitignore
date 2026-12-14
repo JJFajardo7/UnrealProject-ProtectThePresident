@@ -1,0 +1,67 @@
+Visual Studio
+
+.vs/
+**/.vs/
+
+Compiled Object files
+
+*.slo
+*.lo
+*.o
+*.obj
+
+Precompiled Headers
+
+*.gch
+*.pch
+
+Compiled Dynamic libraries
+
+*.so
+*.dylib
+*.dll
+
+Fortran module files
+
+*.mod
+
+Compiled Static libraries
+
+*.lai
+*.la
+*.a
+*.lib
+
+Executables
+
+*.exe
+*.out
+*.app
+*.ipa
+
+IDE and project files
+
+*.xcodeproj
+*.xcworkspace
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+Precompiled Assets
+
+SourceArt//*.png
+SourceArt//*.tga
+
+Unreal Engine generated folders
+
+**/Binaries/
+**/DerivedDataCache/
+**/Intermediate/
+**/Saved/
+
+Unreal generated file order logs
+
+**/Build/Windows/FileOpenOrder/

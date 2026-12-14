@@ -1,0 +1,4255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FGenericCrashContext>
+	<RuntimeProperties>
+		<CrashVersion>3</CrashVersion>
+		<ExecutionGuid>02BD77CF4AB6F72055EE2AB34DDF4F1A</ExecutionGuid>
+		<CrashGUID>UECC-Windows-1E05623E4055741E7E9BEDA4EF799098_0000</CrashGUID>
+		<IsEnsure>false</IsEnsure>
+		<IsStall>false</IsStall>
+		<IsAssert>false</IsAssert>
+		<CrashType>OutOfMemory</CrashType>
+		<ErrorMessage>Fatal error: [File:D:\build\++UE5\Sync\Engine\Source\Runtime\Core\Private\GenericPlatform\GenericPlatformMemory.cpp] [Line: 263] 
+Ran out of memory allocating 296 (0.0 MiB) bytes with alignment 16. Last error msg: The paging file is too small for this operation to complete..
+
+
+</ErrorMessage>
+		<CrashReporterMessage />
+		<CrashReporterMessage>Attended</CrashReporterMessage>
+		<ProcessId>44900</ProcessId>
+		<SecondsSinceStart>13757</SecondsSinceStart>
+		<IsInternalBuild>false</IsInternalBuild>
+		<IsPerforceBuild>false</IsPerforceBuild>
+		<IsWithDebugInfo>true</IsWithDebugInfo>
+		<IsSourceDistribution>false</IsSourceDistribution>
+		<GameName>UE-ProtectThePresident</GameName>
+		<ExecutableName>UnrealEditor</ExecutableName>
+		<BuildConfiguration>Development</BuildConfiguration>
+		<GameSessionID />
+		<PlatformName>WindowsEditor</PlatformName>
+		<PlatformFullName>Win64 [Windows 11 (23H2) [10.0.22631.5189]  64b]</PlatformFullName>
+		<PlatformNameIni>Windows</PlatformNameIni>
+		<EngineMode>Editor</EngineMode>
+		<EngineModeEx>Vanilla</EngineModeEx>
+		<DeploymentName />
+		<EngineVersion>5.5.2-39378466+++UE5+Release-5.5</EngineVersion>
+		<EngineCompatibleVersion>5.5.2-39378466+++UE5+Release-5.5</EngineCompatibleVersion>
+		<CommandLine>C:/GithubRepos/unreal-design-fundamentals-JJFajardo7/ProtectThePresident/ProtectThePresident.uproject</CommandLine>
+		<LanguageLCID>9</LanguageLCID>
+		<AppDefaultLocale>en-US</AppDefaultLocale>
+		<BuildVersion>++UE5+Release-5.5-CL-39378466</BuildVersion>
+		<Symbols>**UE5*Release-5.5-CL-39378466-Win64-Development</Symbols>
+		<IsUERelease>true</IsUERelease>
+		<IsRequestingExit>false</IsRequestingExit>
+		<UserName />
+		<BaseDir>C:/Program Files/Epic Games/UE_5.5/Engine/Binaries/Win64/</BaseDir>
+		<RootDir>C:/Program Files/Epic Games/UE_5.5/</RootDir>
+		<MachineId>212B251B4A0CEE7E8FD4869834B1DC1D</MachineId>
+		<LoginId>212b251b4a0cee7e8fd4869834b1dc1d</LoginId>
+		<EpicAccountId>1431cd9c74cf4d37a143e48089e832c3</EpicAccountId>
+		<SourceContext />
+		<UserDescription />
+		<UserActivityHint>Layout=&quot;LevelEditor&quot; Label=&quot;MilitaryBase&quot; Content=SLevelEditor</UserActivityHint>
+		<CrashDumpMode>0</CrashDumpMode>
+		<GameStateName />
+		<Misc.NumberOfCores>8</Misc.NumberOfCores>
+		<Misc.NumberOfCoresIncludingHyperthreads>16</Misc.NumberOfCoresIncludingHyperthreads>
+		<Misc.Is64bitOperatingSystem>1</Misc.Is64bitOperatingSystem>
+		<Misc.CPUVendor>GenuineIntel</Misc.CPUVendor>
+		<Misc.CPUBrand>11th Gen Intel(R) Core(TM) i7-11700 @ 2.50GHz</Misc.CPUBrand>
+		<Misc.PrimaryGPUBrand>NVIDIA GeForce RTX 3060</Misc.PrimaryGPUBrand>
+		<Misc.OSVersionMajor>Windows 11 (23H2) [10.0.22631.5189]</Misc.OSVersionMajor>
+		<Misc.OSVersionMinor />
+		<Misc.AnticheatProvider />
+		<MemoryStats.TotalPhysical>16929685504</MemoryStats.TotalPhysical>
+		<MemoryStats.TotalVirtual>30590386176</MemoryStats.TotalVirtual>
+		<MemoryStats.PageSize>4096</MemoryStats.PageSize>
+		<MemoryStats.TotalPhysicalGB>16</MemoryStats.TotalPhysicalGB>
+		<MemoryStats.AvailablePhysical>521539584</MemoryStats.AvailablePhysical>
+		<MemoryStats.AvailableVirtual>44425216</MemoryStats.AvailableVirtual>
+		<MemoryStats.UsedPhysical>10344898560</MemoryStats.UsedPhysical>
+		<MemoryStats.PeakUsedPhysical>10896826368</MemoryStats.PeakUsedPhysical>
+		<MemoryStats.UsedVirtual>31525257216</MemoryStats.UsedVirtual>
+		<MemoryStats.PeakUsedVirtual>31567278080</MemoryStats.PeakUsedVirtual>
+		<MemoryStats.bIsOOM>1</MemoryStats.bIsOOM>
+		<MemoryStats.OOMAllocationSize>296</MemoryStats.OOMAllocationSize>
+		<MemoryStats.OOMAllocationAlignment>16</MemoryStats.OOMAllocationAlignment>
+		<NumMinidumpFramesToIgnore>5</NumMinidumpFramesToIgnore>
+		<CallStack />
+		<PCallStack>
+
+UnrealEditor-Core 0x00007ffe88460000 + 1cacfd 
+UnrealEditor-Core 0x00007ffe88460000 + 1f5f13 
+UnrealEditor-Core 0x00007ffe88460000 + 2cc2bf 
+UnrealEditor-Core 0x00007ffe88460000 + 2c95b1 
+UnrealEditor-Core 0x00007ffe88460000 + 29ba3c 
+UnrealEditor-Core 0x00007ffe88460000 + 2c97f7 
+UnrealEditor-D3D12RHI 0x00007ffe45a30000 + 157178 
+UnrealEditor-D3D12RHI 0x00007ffe45a30000 + 17153d 
+UnrealEditor-Engine 0x00007ffe56680000 + 1684af2 
+UnrealEditor-Engine 0x00007ffe56680000 + 16b711d 
+UnrealEditor-RenderCore 0x00007ffec39d0000 + 178c12 
+UnrealEditor-Engine 0x00007ffe56680000 + 22e2212 
+UnrealEditor-Engine 0x00007ffe56680000 + 22a33cc 
+UnrealEditor-RenderCore 0x00007ffec39d0000 + 19c2e5 
+UnrealEditor-RenderCore 0x00007ffec39d0000 + 1c9fef 
+UnrealEditor-Core 0x00007ffe88460000 + 102722 
+UnrealEditor-Core 0x00007ffe88460000 + f7d4a 
+UnrealEditor-Core 0x00007ffe88460000 + f81ee 
+UnrealEditor-RenderCore 0x00007ffec39d0000 + 1f893c 
+UnrealEditor-RenderCore 0x00007ffec39d0000 + 1fd9d4 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</PCallStack>
+		<PCallStackHash>0D7F26271223B640274C7697AE425E7F20C0E6CF</PCallStackHash>
+		<Threads>
+			<Thread>
+				<CallStack>UnrealEditor-Engine 0x00007ffe56680000 + 57d5e0 
+UnrealEditor-Engine 0x00007ffe56680000 + 5ad0d5 
+UnrealEditor-Engine 0x00007ffe56680000 + 28709e5 
+UnrealEditor-Engine 0x00007ffe56680000 + 15e0917 
+UnrealEditor-Engine 0x00007ffe56680000 + 5a0f44 
+UnrealEditor-Engine 0x00007ffe56680000 + 5d2a8c 
+UnrealEditor-Engine 0x00007ffe56680000 + 5b0e61 
+UnrealEditor-Engine 0x00007ffe56680000 + 1249cb1 
+UnrealEditor-Engine 0x00007ffe56680000 + 129b5d3 
+UnrealEditor-CoreUObject 0x00007ffe8f550000 + 68f1e3 
+UnrealEditor-CoreUObject 0x00007ffe8f550000 + 692c96 
+UnrealEditor-CoreUObject 0x00007ffe8f550000 + 659198 
+UnrealEditor-CoreUObject 0x00007ffe8f550000 + 60f4ac 
+UnrealEditor-CoreUObject 0x00007ffe8f550000 + 61de85 
+UnrealEditor-CoreUObject 0x00007ffe8f550000 + 658d5c 
+UnrealEditor-CoreUObject 0x00007ffe8f550000 + 659198 
+UnrealEditor-CoreUObject 0x00007ffe8f550000 + 658abc 
+UnrealEditor-CoreUObject 0x00007ffe8f550000 + 2602d3 
+UnrealEditor-CoreUObject 0x00007ffe8f550000 + 6586ae 
+UnrealEditor-Engine 0x00007ffe56680000 + 5d9117 
+UnrealEditor-Engine 0x00007ffe56680000 + 5fbdff 
+UnrealEditor-Engine 0x00007ffe56680000 + 5fbeaa 
+UnrealEditor-Engine 0x00007ffe56680000 + 5abf9f 
+UnrealEditor-Engine 0x00007ffe56680000 + 26988e6 
+UnrealEditor-Core 0x00007ffe88460000 + 102722 
+UnrealEditor-Core 0x00007ffe88460000 + f7d4a 
+UnrealEditor-Core 0x00007ffe88460000 + f81ee 
+UnrealEditor-Core 0x00007ffe88460000 + 1059aa 
+UnrealEditor-Engine 0x00007ffe56680000 + 26f3a84 
+UnrealEditor-Engine 0x00007ffe56680000 + 270351d 
+UnrealEditor-Engine 0x00007ffe56680000 + 16cc7ff 
+UnrealEditor-Engine 0x00007ffe56680000 + 16d528c 
+UnrealEditor-UnrealEd 0x00007ffe636f0000 + 884b78 
+UnrealEditor-UnrealEd 0x00007ffe636f0000 + 1513c26 
+UnrealEditor 0x00007ff6dd440000 + 6b47 
+UnrealEditor 0x00007ff6dd440000 + 257ac 
+UnrealEditor 0x00007ff6dd440000 + 2589a 
+UnrealEditor 0x00007ff6dd440000 + 29114 
+UnrealEditor 0x00007ff6dd440000 + 3bd04 
+UnrealEditor 0x00007ff6dd440000 + 3f0ba 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>33096</ThreadID>
+				<ThreadName>GameThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0704 
+KERNELBASE 0x00007fff19510000 + 80bf3 
+KERNEL32 0x00007fff1a8e0000 + 16ebc 
+UnrealEditor-Core 0x00007ffe88460000 + 6b1e83 
+UnrealEditor-Core 0x00007ffe88460000 + 6a42a4 
+UnrealEditor-Core 0x00007ffe88460000 + 6b3fd9 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>29472</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0a64 
+ntdll 0x00007fff1c170000 + 55693 
+KERNELBASE 0x00007fff19510000 + 49ffd 
+UnrealEditor-TraceLog 0x00007fff0d0e0000 + 12295 
+UnrealEditor-TraceLog 0x00007fff0d0e0000 + 1086 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>69788</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7b55 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>73680</ThreadID>
+				<ThreadName>BackgroundThreadPool #0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7b55 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>48724</ThreadID>
+				<ThreadName>BackgroundThreadPool #1</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + f68b5 
+UnrealEditor-Core 0x00007ffe88460000 + d6c67 
+UnrealEditor-Core 0x00007ffe88460000 + 10632c 
+UnrealEditor-Core 0x00007ffe88460000 + cb0d6 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>15912</ThreadID>
+				<ThreadName>Foreground Worker #0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + f68b5 
+UnrealEditor-Core 0x00007ffe88460000 + d6c67 
+UnrealEditor-Core 0x00007ffe88460000 + 10632c 
+UnrealEditor-Core 0x00007ffe88460000 + cb0d6 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>50172</ThreadID>
+				<ThreadName>Foreground Worker #1</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + f68b5 
+UnrealEditor-Core 0x00007ffe88460000 + d6c67 
+UnrealEditor-Core 0x00007ffe88460000 + 10632c 
+UnrealEditor-Core 0x00007ffe88460000 + cb0d6 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>19712</ThreadID>
+				<ThreadName>Background Worker #0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + f68b5 
+UnrealEditor-Core 0x00007ffe88460000 + d6c67 
+UnrealEditor-Core 0x00007ffe88460000 + 10632c 
+UnrealEditor-Core 0x00007ffe88460000 + cb0d6 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>48604</ThreadID>
+				<ThreadName>Background Worker #1</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + f68b5 
+UnrealEditor-Core 0x00007ffe88460000 + d6c67 
+UnrealEditor-Core 0x00007ffe88460000 + 10632c 
+UnrealEditor-Core 0x00007ffe88460000 + cb0d6 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>17400</ThreadID>
+				<ThreadName>Background Worker #2</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + f68b5 
+UnrealEditor-Core 0x00007ffe88460000 + d6c67 
+UnrealEditor-Core 0x00007ffe88460000 + 10632c 
+UnrealEditor-Core 0x00007ffe88460000 + cb0d6 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>3488</ThreadID>
+				<ThreadName>Background Worker #3</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + f68b5 
+UnrealEditor-Core 0x00007ffe88460000 + d6c67 
+UnrealEditor-Core 0x00007ffe88460000 + 10632c 
+UnrealEditor-Core 0x00007ffe88460000 + cb0d6 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>11792</ThreadID>
+				<ThreadName>Background Worker #4</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + f68b5 
+UnrealEditor-Core 0x00007ffe88460000 + d6c67 
+UnrealEditor-Core 0x00007ffe88460000 + 10632c 
+UnrealEditor-Core 0x00007ffe88460000 + cb0d6 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>63524</ThreadID>
+				<ThreadName>Background Worker #5</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + f68b5 
+UnrealEditor-Core 0x00007ffe88460000 + d6c67 
+UnrealEditor-Core 0x00007ffe88460000 + 10632c 
+UnrealEditor-Core 0x00007ffe88460000 + cb0d6 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>72108</ThreadID>
+				<ThreadName>Background Worker #6</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + f68b5 
+UnrealEditor-Core 0x00007ffe88460000 + d6c67 
+UnrealEditor-Core 0x00007ffe88460000 + 10632c 
+UnrealEditor-Core 0x00007ffe88460000 + cb0d6 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>26672</ThreadID>
+				<ThreadName>Background Worker #7</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + f68b5 
+UnrealEditor-Core 0x00007ffe88460000 + d6c67 
+UnrealEditor-Core 0x00007ffe88460000 + 10632c 
+UnrealEditor-Core 0x00007ffe88460000 + cb0d6 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>62428</ThreadID>
+				<ThreadName>Background Worker #8</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + f68b5 
+UnrealEditor-Core 0x00007ffe88460000 + d6c67 
+UnrealEditor-Core 0x00007ffe88460000 + 10632c 
+UnrealEditor-Core 0x00007ffe88460000 + cb0d6 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>27700</ThreadID>
+				<ThreadName>Background Worker #9</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + f68b5 
+UnrealEditor-Core 0x00007ffe88460000 + d6c67 
+UnrealEditor-Core 0x00007ffe88460000 + 10632c 
+UnrealEditor-Core 0x00007ffe88460000 + cb0d6 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>68700</ThreadID>
+				<ThreadName>Background Worker #10</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + f68b5 
+UnrealEditor-Core 0x00007ffe88460000 + d6c67 
+UnrealEditor-Core 0x00007ffe88460000 + 10632c 
+UnrealEditor-Core 0x00007ffe88460000 + cb0d6 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>19924</ThreadID>
+				<ThreadName>Background Worker #11</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0a64 
+ntdll 0x00007fff1c170000 + 55693 
+KERNELBASE 0x00007fff19510000 + 49ffd 
+UnrealEditor-Core 0x00007ffe88460000 + 506ac5 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>69544</ThreadID>
+				<ThreadName>FAsyncWriter_ProtectThePresident</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Media 0x00007ffec22a0000 + 663c 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>16136</ThreadID>
+				<ThreadName>FMediaTicker</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a4034 
+ntdll 0x00007fff1c170000 + 3586e 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>71216</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0a64 
+ntdll 0x00007fff1c170000 + 55693 
+KERNELBASE 0x00007fff19510000 + 49ffd 
+EOSSDK-Win64-Shipping 0x00007ffe46e70000 + aa42bb 
+EOSSDK-Win64-Shipping 0x00007ffe46e70000 + a85fb7 
+EOSSDK-Win64-Shipping 0x00007ffe46e70000 + a85e7c 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>61524</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0f34 
+KERNELBASE 0x00007fff19510000 + 56479 
+UnrealEditor-HTTP 0x00007ffe8b780000 + 248d07 
+UnrealEditor-HTTP 0x00007ffe8b780000 + 2466ad 
+UnrealEditor-HTTP 0x00007ffe8b780000 + a6ece 
+UnrealEditor-HTTP 0x00007ffe8b780000 + b2499 
+UnrealEditor-HTTP 0x00007ffe8b780000 + b1040 
+UnrealEditor-HTTP 0x00007ffe8b780000 + b1536 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>42152</ThreadID>
+				<ThreadName>HttpManagerThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0a64 
+ntdll 0x00007fff1c170000 + 55693 
+KERNELBASE 0x00007fff19510000 + 49ffd 
+UnrealEditor-WebSockets 0x00007ffe46510000 + 7f5d1 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>67228</ThreadID>
+				<ThreadName>LibwebsocketsThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a3fd4 
+ntdll 0x00007fff1c170000 + 33ec5 
+ntdll 0x00007fff1c170000 + 4febc 
+ntdll 0x00007fff1c170000 + 4bf83 
+KERNELBASE 0x00007fff19510000 + 6f8b3 
+UnrealEditor-Core 0x00007ffe88460000 + 45986c 
+UnrealEditor-Core 0x00007ffe88460000 + 1050c9 
+UnrealEditor-Core 0x00007ffe88460000 + 104ccc 
+UnrealEditor-Core 0x00007ffe88460000 + 5116e0 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>47604</ThreadID>
+				<ThreadName>OutputDeviceRedirector</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7b55 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>52136</ThreadID>
+				<ThreadName>IOThreadPool #0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7b55 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>20020</ThreadID>
+				<ThreadName>IOThreadPool #1</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7b55 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>43476</ThreadID>
+				<ThreadName>IOThreadPool #2</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7b55 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>68704</ThreadID>
+				<ThreadName>IOThreadPool #3</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+nvoglv64 0x00007ffe427e0000 + 9e8e2a 
+nvoglv64 0x00007ffe427e0000 + 7696f9 
+nvoglv64 0x00007ffe427e0000 + 76910e 
+nvoglv64 0x00007ffe427e0000 + 9ea9b8 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>26772</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0504 
+KERNELBASE 0x00007fff19510000 + 28e93 
+NvMessageBus 0x00007fff051c0000 + 65eca 
+NvMessageBus 0x00007fff051c0000 + 62cc6 
+NvMessageBus 0x00007fff051c0000 + 2501ca 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>45992</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a3fd4 
+ntdll 0x00007fff1c170000 + 697db 
+KERNELBASE 0x00007fff19510000 + 6f909 
+NvMessageBus 0x00007fff051c0000 + 1eab39 
+NvMessageBus 0x00007fff051c0000 + 205c2 
+NvMessageBus 0x00007fff051c0000 + 17fda 
+NvMessageBus 0x00007fff051c0000 + 2501ca 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>58948</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a3fd4 
+ntdll 0x00007fff1c170000 + 697db 
+KERNELBASE 0x00007fff19510000 + 6f909 
+nvwgf2umx 0x00007ffef9320000 + fa557d 
+nvwgf2umx 0x00007ffef9320000 + fa5776 
+nvwgf2umx 0x00007ffef9320000 + 443a93 
+nvwgf2umx 0x00007ffef9320000 + 448d0f 
+nvwgf2umx 0x00007ffef9320000 + f742fa 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>19792</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0f34 
+KERNELBASE 0x00007fff19510000 + 56479 
+KERNELBASE 0x00007fff19510000 + 5637e 
+nvwgf2umx 0x00007ffef9320000 + da706 
+nvwgf2umx 0x00007ffef9320000 + f742fa 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>67704</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+nvwgf2umx 0x00007ffef9320000 + 947068 
+nvwgf2umx 0x00007ffef9320000 + f742fa 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>65852</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a3fd4 
+ntdll 0x00007fff1c170000 + 697db 
+KERNELBASE 0x00007fff19510000 + 6f909 
+D3D12Core 0x00007ffe456c0000 + 9a629 
+D3D12Core 0x00007ffe456c0000 + 35378 
+D3D12Core 0x00007ffe456c0000 + 167844 
+D3D12Core 0x00007ffe456c0000 + a7f8f 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>70632</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a3fd4 
+ntdll 0x00007fff1c170000 + 697db 
+KERNELBASE 0x00007fff19510000 + 6f909 
+D3D12Core 0x00007ffe456c0000 + 9a629 
+D3D12Core 0x00007ffe456c0000 + 35378 
+D3D12Core 0x00007ffe456c0000 + 167844 
+D3D12Core 0x00007ffe456c0000 + a7f8f 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>30468</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a3fd4 
+ntdll 0x00007fff1c170000 + 697db 
+KERNELBASE 0x00007fff19510000 + 6f909 
+D3D12Core 0x00007ffe456c0000 + 9a629 
+D3D12Core 0x00007ffe456c0000 + 35378 
+D3D12Core 0x00007ffe456c0000 + 167844 
+D3D12Core 0x00007ffe456c0000 + a7f8f 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>51832</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a3fd4 
+ntdll 0x00007fff1c170000 + 697db 
+KERNELBASE 0x00007fff19510000 + 6f909 
+D3D12Core 0x00007ffe456c0000 + 9a629 
+D3D12Core 0x00007ffe456c0000 + 35378 
+D3D12Core 0x00007ffe456c0000 + 167844 
+D3D12Core 0x00007ffe456c0000 + a7f8f 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>68308</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0f34 
+KERNELBASE 0x00007fff19510000 + 56479 
+KERNELBASE 0x00007fff19510000 + 5637e 
+nvwgf2umx 0x00007ffef9320000 + da706 
+nvwgf2umx 0x00007ffef9320000 + f742fa 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>73084</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0f34 
+KERNELBASE 0x00007fff19510000 + 56479 
+KERNELBASE 0x00007fff19510000 + 5637e 
+nvwgf2umx 0x00007ffef9320000 + da706 
+nvwgf2umx 0x00007ffef9320000 + f742fa 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>48624</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0f34 
+KERNELBASE 0x00007fff19510000 + 56479 
+KERNELBASE 0x00007fff19510000 + 5637e 
+nvwgf2umx 0x00007ffef9320000 + da706 
+nvwgf2umx 0x00007ffef9320000 + f742fa 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>29708</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-D3D12RHI 0x00007ffe45a30000 + 12f1d5 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>72812</ThreadID>
+				<ThreadName>RHIInterruptThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-D3D12RHI 0x00007ffe45a30000 + 12f1d5 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>30516</ThreadID>
+				<ThreadName>RHISubmissionThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7b55 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>47052</ThreadID>
+				<ThreadName>DDC IO ThreadPool #0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7b55 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>14800</ThreadID>
+				<ThreadName>DDC IO ThreadPool #1</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7b55 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>20816</ThreadID>
+				<ThreadName>DDC IO ThreadPool #2</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7b55 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>66652</ThreadID>
+				<ThreadName>DDC IO ThreadPool #3</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-DerivedDataCache 0x00007ffe8e9c0000 + 154631 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>15768</ThreadID>
+				<ThreadName>FileSystemCacheStoreMaintainer</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0a64 
+ntdll 0x00007fff1c170000 + 55693 
+KERNELBASE 0x00007fff19510000 + 49ffd 
+UnrealEditor-Core 0x00007ffe88460000 + 6b6b89 
+UnrealEditor-Engine 0x00007ffe56680000 + 215b972 
+UnrealEditor-Engine 0x00007ffe56680000 + 2198463 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>43464</ThreadID>
+				<ThreadName>ShaderCompilingThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0f34 
+KERNELBASE 0x00007fff19510000 + 56479 
+UnrealEditor-DerivedDataCache 0x00007ffe8e9c0000 + 31a5d7 
+UnrealEditor-DerivedDataCache 0x00007ffe8e9c0000 + 317f7d 
+UnrealEditor-DerivedDataCache 0x00007ffe8e9c0000 + 16efb8 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>29852</ThreadID>
+				<ThreadName>HttpConnectionPool</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0a64 
+ntdll 0x00007fff1c170000 + 55693 
+KERNELBASE 0x00007fff19510000 + 49ffd 
+UnrealEditor-Core 0x00007ffe88460000 + 6b6b89 
+UnrealEditor-AssetRegistry 0x00007ffe974c0000 + 90470 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>48316</ThreadID>
+				<ThreadName>FAssetDataGatherer</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0a64 
+ntdll 0x00007fff1c170000 + 55693 
+KERNELBASE 0x00007fff19510000 + 49ffd 
+UnrealEditor-Core 0x00007ffe88460000 + 6b6b89 
+UnrealEditor-AssetRegistry 0x00007ffe974c0000 + 901b3 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>37360</ThreadID>
+				<ThreadName>FAssetDataDiscovery</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + 3543e6 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>39020</ThreadID>
+				<ThreadName>IoDispatcher</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+nvcuda64 0x00007ffe19510000 + 421d15 
+nvcuda64 0x00007ffe19510000 + 1e9f47 
+nvcuda64 0x00007ffe19510000 + 1508328 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>67788</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0f34 
+KERNELBASE 0x00007fff19510000 + 56479 
+KERNELBASE 0x00007fff19510000 + 5637e 
+nvcuda64 0x00007ffe19510000 + 1ea524 
+nvcuda64 0x00007ffe19510000 + 2c2c22 
+nvcuda64 0x00007ffe19510000 + 1e9f47 
+nvcuda64 0x00007ffe19510000 + 1508328 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>6764</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Messaging 0x00007ffe41fc0000 + 2415c 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>21500</ThreadID>
+				<ThreadName>FMessageBus.DefaultBus.Router</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + f7a9a 
+UnrealEditor-Core 0x00007ffe88460000 + f81ee 
+UnrealEditor-RenderCore 0x00007ffec39d0000 + 1fd8a6 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>66056</ThreadID>
+				<ThreadName>RHIThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>KERNELBASE 0x00007fff19510000 + 6016c 
+UnrealEditor-Core 0x00007ffe88460000 + 6b1592 
+UnrealEditor-Core 0x00007ffe88460000 + 6b4cc0 
+UnrealEditor-Core 0x00007ffe88460000 + 4fa99f 
+UnrealEditor-Core 0x00007ffe88460000 + 39092d 
+UnrealEditor-Core 0x00007ffe88460000 + 1cacfd 
+UnrealEditor-Core 0x00007ffe88460000 + 1f5f13 
+UnrealEditor-Core 0x00007ffe88460000 + 2cc2bf 
+UnrealEditor-Core 0x00007ffe88460000 + 2c95b1 
+UnrealEditor-Core 0x00007ffe88460000 + 29ba3c 
+UnrealEditor-Core 0x00007ffe88460000 + 2c97f7 
+UnrealEditor-D3D12RHI 0x00007ffe45a30000 + 157178 
+UnrealEditor-D3D12RHI 0x00007ffe45a30000 + 17153d 
+UnrealEditor-Engine 0x00007ffe56680000 + 1684af2 
+UnrealEditor-Engine 0x00007ffe56680000 + 16b711d 
+UnrealEditor-RenderCore 0x00007ffec39d0000 + 178c12 
+UnrealEditor-Engine 0x00007ffe56680000 + 22e2212 
+UnrealEditor-Engine 0x00007ffe56680000 + 22a33cc 
+UnrealEditor-RenderCore 0x00007ffec39d0000 + 19c2e5 
+UnrealEditor-RenderCore 0x00007ffec39d0000 + 1c9fef 
+UnrealEditor-Core 0x00007ffe88460000 + 102722 
+UnrealEditor-Core 0x00007ffe88460000 + f7d4a 
+UnrealEditor-Core 0x00007ffe88460000 + f81ee 
+UnrealEditor-RenderCore 0x00007ffec39d0000 + 1f893c 
+UnrealEditor-RenderCore 0x00007ffec39d0000 + 1fd9d4 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>true</IsCrashed>
+				<Registers />
+				<ThreadID>72964</ThreadID>
+				<ThreadName>RenderThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0a64 
+ntdll 0x00007fff1c170000 + 55693 
+KERNELBASE 0x00007fff19510000 + 49ffd 
+UnrealEditor-Core 0x00007ffe88460000 + 6b6b89 
+UnrealEditor-RenderCore 0x00007ffec39d0000 + 1fdb08 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>25976</ThreadID>
+				<ThreadName>RTHeartBeat 0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a3fd4 
+ntdll 0x00007fff1c170000 + 697db 
+KERNELBASE 0x00007fff19510000 + 6f909 
+onnxruntime 0x00007ffe2e320000 + 8128f9 
+onnxruntime 0x00007ffe2e320000 + 812101 
+onnxruntime 0x00007ffe2e320000 + 803e03 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>41540</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a3fd4 
+ntdll 0x00007fff1c170000 + 697db 
+KERNELBASE 0x00007fff19510000 + 6f909 
+onnxruntime 0x00007ffe2e320000 + 8128f9 
+onnxruntime 0x00007ffe2e320000 + 812101 
+onnxruntime 0x00007ffe2e320000 + 803e03 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>38828</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a3fd4 
+ntdll 0x00007fff1c170000 + 697db 
+KERNELBASE 0x00007fff19510000 + 6f909 
+onnxruntime 0x00007ffe2e320000 + 8128f9 
+onnxruntime 0x00007ffe2e320000 + 812101 
+onnxruntime 0x00007ffe2e320000 + 803e03 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>70492</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a3fd4 
+ntdll 0x00007fff1c170000 + 697db 
+KERNELBASE 0x00007fff19510000 + 6f909 
+onnxruntime 0x00007ffe2e320000 + 8128f9 
+onnxruntime 0x00007ffe2e320000 + 812101 
+onnxruntime 0x00007ffe2e320000 + 803e03 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>1328</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a3fd4 
+ntdll 0x00007fff1c170000 + 697db 
+KERNELBASE 0x00007fff19510000 + 6f909 
+onnxruntime 0x00007ffe2e320000 + 8128f9 
+onnxruntime 0x00007ffe2e320000 + 812101 
+onnxruntime 0x00007ffe2e320000 + 803e03 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>58760</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a3fd4 
+ntdll 0x00007fff1c170000 + 697db 
+KERNELBASE 0x00007fff19510000 + 6f909 
+onnxruntime 0x00007ffe2e320000 + 8128f9 
+onnxruntime 0x00007ffe2e320000 + 812101 
+onnxruntime 0x00007ffe2e320000 + 803e03 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>48392</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a3fd4 
+ntdll 0x00007fff1c170000 + 697db 
+KERNELBASE 0x00007fff19510000 + 6f909 
+onnxruntime 0x00007ffe2e320000 + 8128f9 
+onnxruntime 0x00007ffe2e320000 + 812101 
+onnxruntime 0x00007ffe2e320000 + 803e03 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>47536</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a3fd4 
+ntdll 0x00007fff1c170000 + 697db 
+KERNELBASE 0x00007fff19510000 + 6f909 
+onnxruntime 0x00007ffe2e320000 + 8128f9 
+onnxruntime 0x00007ffe2e320000 + 812101 
+onnxruntime 0x00007ffe2e320000 + 803e03 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>59548</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a3fd4 
+ntdll 0x00007fff1c170000 + 697db 
+KERNELBASE 0x00007fff19510000 + 6f909 
+onnxruntime 0x00007ffe2e320000 + 8128f9 
+onnxruntime 0x00007ffe2e320000 + 812101 
+onnxruntime 0x00007ffe2e320000 + 803e03 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>68760</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a3fd4 
+ntdll 0x00007fff1c170000 + 697db 
+KERNELBASE 0x00007fff19510000 + 6f909 
+onnxruntime 0x00007ffe2e320000 + 8128f9 
+onnxruntime 0x00007ffe2e320000 + 812101 
+onnxruntime 0x00007ffe2e320000 + 803e03 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>12608</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a3fd4 
+ntdll 0x00007fff1c170000 + 697db 
+KERNELBASE 0x00007fff19510000 + 6f909 
+onnxruntime 0x00007ffe2e320000 + 8128f9 
+onnxruntime 0x00007ffe2e320000 + 812101 
+onnxruntime 0x00007ffe2e320000 + 803e03 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>17976</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a3fd4 
+ntdll 0x00007fff1c170000 + 697db 
+KERNELBASE 0x00007fff19510000 + 6f909 
+onnxruntime 0x00007ffe2e320000 + 8128f9 
+onnxruntime 0x00007ffe2e320000 + 812101 
+onnxruntime 0x00007ffe2e320000 + 803e03 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>72268</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a3fd4 
+ntdll 0x00007fff1c170000 + 697db 
+KERNELBASE 0x00007fff19510000 + 6f909 
+onnxruntime 0x00007ffe2e320000 + 8128f9 
+onnxruntime 0x00007ffe2e320000 + 812101 
+onnxruntime 0x00007ffe2e320000 + 803e03 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>51932</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a3fd4 
+ntdll 0x00007fff1c170000 + 697db 
+KERNELBASE 0x00007fff19510000 + 6f909 
+onnxruntime 0x00007ffe2e320000 + 8128f9 
+onnxruntime 0x00007ffe2e320000 + 812101 
+onnxruntime 0x00007ffe2e320000 + 803e03 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>65004</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-UdpMessaging 0x00000230cfbc0000 + 673d6 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>68280</ThreadID>
+				<ThreadName>FUdpMessageBeacon</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-UdpMessaging 0x00000230cfbc0000 + 677d6 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>50824</ThreadID>
+				<ThreadName>FUdpMessageProcessor.Sender</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+MSWSOCK 0x00007fff187d0000 + 898f 
+MSWSOCK 0x00007fff187d0000 + 1f74 
+WS2_32 0x00007fff1b6e0000 + 12ad2 
+UnrealEditor-Sockets 0x00007ffec56c0000 + ffff 
+UnrealEditor-Sockets 0x00007ffec56c0000 + 18b6a 
+UnrealEditor-UdpMessaging 0x00000230cfbc0000 + 74841 
+UnrealEditor-UdpMessaging 0x00000230cfbc0000 + 67700 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>65744</ThreadID>
+				<ThreadName>UdpMessageMulticastReceiver</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+MSWSOCK 0x00007fff187d0000 + 898f 
+MSWSOCK 0x00007fff187d0000 + 1f74 
+WS2_32 0x00007fff1b6e0000 + 12ad2 
+UnrealEditor-Sockets 0x00007ffec56c0000 + ffff 
+UnrealEditor-Sockets 0x00007ffec56c0000 + 18b6a 
+UnrealEditor-UdpMessaging 0x00000230cfbc0000 + 74841 
+UnrealEditor-UdpMessaging 0x00000230cfbc0000 + 67700 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>40164</ThreadID>
+				<ThreadName>UdpMessageUnicastReceiver</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0a64 
+ntdll 0x00007fff1c170000 + 55693 
+KERNELBASE 0x00007fff19510000 + 49ffd 
+UnrealEditor-Core 0x00007ffe88460000 + 6b6b89 
+UnrealEditor-TcpMessaging 0x00000230cfcf0000 + 1255e 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>58532</ThreadID>
+				<ThreadName>FTcpMessageTransport</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-LiveCoding 0x00007ffe42050000 + 27606 
+UnrealEditor-LiveCoding 0x00007ffe42050000 + 1a7b 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>39628</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-LiveCoding 0x00007ffe42050000 + 2b1c1 
+UnrealEditor-LiveCoding 0x00007ffe42050000 + 29091 
+UnrealEditor-LiveCoding 0x00007ffe42050000 + 1b18 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>55632</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-LiveLink 0x00007ffe22230000 + ccb55 
+Unknown 0x0000000000000000 + 7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>9472</ThreadID>
+				<ThreadName>LiveLinkMessageBusDiscoveryManager</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb 0x00007ffe3fcc0000 + e14e 
+tbb 0x00007ffe3fcc0000 + e03b 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>73668</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb 0x00007ffe3fcc0000 + e14e 
+tbb 0x00007ffe3fcc0000 + e03b 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>66184</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb 0x00007ffe3fcc0000 + e14e 
+tbb 0x00007ffe3fcc0000 + e03b 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>67964</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb 0x00007ffe3fcc0000 + e14e 
+tbb 0x00007ffe3fcc0000 + e03b 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>73380</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb 0x00007ffe3fcc0000 + e14e 
+tbb 0x00007ffe3fcc0000 + e03b 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>34828</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb 0x00007ffe3fcc0000 + e14e 
+tbb 0x00007ffe3fcc0000 + e03b 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>69404</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb 0x00007ffe3fcc0000 + e14e 
+tbb 0x00007ffe3fcc0000 + e03b 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>8548</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb 0x00007ffe3fcc0000 + e14e 
+tbb 0x00007ffe3fcc0000 + e03b 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>61108</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb 0x00007ffe3fcc0000 + e14e 
+tbb 0x00007ffe3fcc0000 + e03b 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>20040</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb 0x00007ffe3fcc0000 + e14e 
+tbb 0x00007ffe3fcc0000 + e03b 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>48368</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb 0x00007ffe3fcc0000 + e14e 
+tbb 0x00007ffe3fcc0000 + e03b 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>68080</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb 0x00007ffe3fcc0000 + e14e 
+tbb 0x00007ffe3fcc0000 + e03b 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>51784</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb 0x00007ffe3fcc0000 + e14e 
+tbb 0x00007ffe3fcc0000 + e03b 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>8460</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb 0x00007ffe3fcc0000 + e14e 
+tbb 0x00007ffe3fcc0000 + e03b 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>67312</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb 0x00007ffe3fcc0000 + e14e 
+tbb 0x00007ffe3fcc0000 + e03b 
+ucrtbase 0x00007fff19c40000 + 29333 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>33364</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0a64 
+ntdll 0x00007fff1c170000 + 55693 
+KERNELBASE 0x00007fff19510000 + 49ffd 
+UnrealEditor-Core 0x00007ffe88460000 + 6b6b89 
+UnrealEditor-ContentBrowserFileDataSource 0x00007ffe336c0000 + 4552e 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>26016</ThreadID>
+				<ThreadName>FContentBrowserFileDataDiscovery</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0a64 
+ntdll 0x00007fff1c170000 + 55693 
+KERNELBASE 0x00007fff19510000 + 49ffd 
+EOSSDK-Win64-Shipping 0x00007ffe46e70000 + ab6c4e 
+EOSSDK-Win64-Shipping 0x00007ffe46e70000 + a85fb7 
+EOSSDK-Win64-Shipping 0x00007ffe46e70000 + a85e7c 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>64628</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-UdpMessaging 0x00000230cfbc0000 + 67504 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>67392</ThreadID>
+				<ThreadName>FUdpMessageProcessor</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-AudioMixerCore 0x00007ffef6e00000 + 675b 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>71052</ThreadID>
+				<ThreadName>AudioMixerNullCallbackThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0f34 
+KERNELBASE 0x00007fff19510000 + 56479 
+xaudio2_9 0x00000230f2bf0000 + 6d25 
+xaudio2_9 0x00000230f2bf0000 + 20a72 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>69704</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-AudioMixerCore 0x00007ffef6e00000 + 6bc1 
+UnrealEditor-AudioMixerCore 0x00007ffef6e00000 + 6a70 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>50424</ThreadID>
+				<ThreadName>AudioMixerRenderThread(1)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+nvwgf2umx 0x00007ffef9320000 + 6e35d2 
+nvwgf2umx 0x00007ffef9320000 + f742fa 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>6052</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0f34 
+KERNELBASE 0x00007fff19510000 + 56479 
+KERNELBASE 0x00007fff19510000 + 5637e 
+nvwgf2umx 0x00007ffef9320000 + 93e1c7 
+nvwgf2umx 0x00007ffef9320000 + a30d2a 
+nvwgf2umx 0x00007ffef9320000 + f742fa 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>7760</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0a64 
+ntdll 0x00007fff1c170000 + 55693 
+KERNELBASE 0x00007fff19510000 + 49ffd 
+UnrealEditor-Core 0x00007ffe88460000 + 6b6b89 
+UnrealEditor-AndroidDeviceDetection 0x00000230fdcf0000 + 3c3f 
+System.Core.ni 0x000002328ed00000 + 85a2fdd1a07 
+Unknown 0x0000000000000000 + 3a989cfc00 
+System.Core.ni 0x000002328ed00000 + 85a31714e58 
+Unknown 0x0000000000000000 + 9b7de9a6 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>44844</ThreadID>
+				<ThreadName>FAndroidDeviceDetectionRunnable</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + d6a8b 
+UnrealEditor-Core 0x00007ffe88460000 + fd5c8 
+UnrealEditor-Core 0x00007ffe88460000 + cb0cf 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28292</ThreadID>
+				<ThreadName>Background Worker (Standby #0)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + d6a8b 
+UnrealEditor-Core 0x00007ffe88460000 + fd5c8 
+UnrealEditor-Core 0x00007ffe88460000 + cb0cf 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>26976</ThreadID>
+				<ThreadName>Foreground Worker (Standby #0)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + d6a8b 
+UnrealEditor-Core 0x00007ffe88460000 + fd5c8 
+UnrealEditor-Core 0x00007ffe88460000 + cb0cf 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>6644</ThreadID>
+				<ThreadName>Background Worker (Standby #1)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + d7cf7 
+UnrealEditor-Core 0x00007ffe88460000 + fd534 
+UnrealEditor-Core 0x00007ffe88460000 + cb0cf 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>39156</ThreadID>
+				<ThreadName>Background Worker (Standby #2)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + d6a8b 
+UnrealEditor-Core 0x00007ffe88460000 + fd5c8 
+UnrealEditor-Core 0x00007ffe88460000 + cb0cf 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>52916</ThreadID>
+				<ThreadName>Background Worker (Standby #3)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0f34 
+KERNELBASE 0x00007fff19510000 + 56479 
+CoreMessaging 0x00007fff15f90000 + 54b77 
+CoreMessaging 0x00007fff15f90000 + 548eb 
+CoreMessaging 0x00007fff15f90000 + 546c2 
+CoreMessaging 0x00007fff15f90000 + 3a196 
+CoreMessaging 0x00007fff15f90000 + 3bd75 
+CoreMessaging 0x00007fff15f90000 + 3955f 
+CoreMessaging 0x00007fff15f90000 + 3839b 
+CoreMessaging 0x00007fff15f90000 + 3081 
+CoreMessaging 0x00007fff15f90000 + 2fbf 
+CoreMessaging 0x00007fff15f90000 + 12166 
+inputhost 0x0000023106540000 + 233c8 
+inputhost 0x0000023106540000 + 36529 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>41240</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + d7cf7 
+UnrealEditor-Core 0x00007ffe88460000 + fd534 
+UnrealEditor-Core 0x00007ffe88460000 + cb0cf 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>31576</ThreadID>
+				<ThreadName>Foreground Worker (Standby #1)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-OnlineSubsystem 0x00007ffe46820000 + d1be6 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>34256</ThreadID>
+				<ThreadName>OnlineAsyncTaskThreadNull DefaultInstance(2)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0a64 
+ntdll 0x00007fff1c170000 + 55693 
+KERNELBASE 0x00007fff19510000 + 49ffd 
+UnrealEditor-Core 0x00007ffe88460000 + 6b6b89 
+UnrealEditor-Engine 0x00007ffe56680000 + 2702bc6 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>36332</ThreadID>
+				<ThreadName>ScreenSaverInhibitor</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+libcef 0x00007ffde3fd0000 + 297eb31 
+libcef 0x00007ffde3fd0000 + 34067b7 
+libcef 0x00007ffde3fd0000 + 3418d4d 
+libcef 0x00007ffde3fd0000 + 2931a73 
+libcef 0x00007ffde3fd0000 + 295d0f4 
+libcef 0x00007ffde3fd0000 + 412ac68 
+libcef 0x00007ffde3fd0000 + 295d29a 
+libcef 0x00007ffde3fd0000 + 297f550 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>48152</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+libcef 0x00007ffde3fd0000 + 297eb31 
+libcef 0x00007ffde3fd0000 + 4f95b29 
+libcef 0x00007ffde3fd0000 + 4f966ae 
+libcef 0x00007ffde3fd0000 + 4f960d8 
+libcef 0x00007ffde3fd0000 + 297f550 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>38916</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0504 
+KERNELBASE 0x00007fff19510000 + 28e93 
+libcef 0x00007ffde3fd0000 + 2979f4b 
+libcef 0x00007ffde3fd0000 + 297a3fd 
+libcef 0x00007ffde3fd0000 + 2979e63 
+libcef 0x00007ffde3fd0000 + 2977e6a 
+libcef 0x00007ffde3fd0000 + 3418d4d 
+libcef 0x00007ffde3fd0000 + 2931a73 
+libcef 0x00007ffde3fd0000 + 295d0f4 
+libcef 0x00007ffde3fd0000 + dde96f 
+libcef 0x00007ffde3fd0000 + 295d29a 
+libcef 0x00007ffde3fd0000 + 297f550 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>54572</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+libcef 0x00007ffde3fd0000 + 297e912 
+libcef 0x00007ffde3fd0000 + 3406802 
+libcef 0x00007ffde3fd0000 + 3418d4d 
+libcef 0x00007ffde3fd0000 + 2931a73 
+libcef 0x00007ffde3fd0000 + 295d0f4 
+libcef 0x00007ffde3fd0000 + 295d29a 
+libcef 0x00007ffde3fd0000 + 297f550 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>24760</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>win32u 0x00007fff19d60000 + ad84 
+libcef 0x00007ffde3fd0000 + 412e5b1 
+libcef 0x00007ffde3fd0000 + 4f966ae 
+libcef 0x00007ffde3fd0000 + 4f962d8 
+libcef 0x00007ffde3fd0000 + 297f550 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>57164</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>win32u 0x00007fff19d60000 + ad84 
+libcef 0x00007ffde3fd0000 + 412e5b1 
+libcef 0x00007ffde3fd0000 + 4f966ae 
+libcef 0x00007ffde3fd0000 + 4f962d8 
+libcef 0x00007ffde3fd0000 + 297f550 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>57568</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a3fd4 
+ntdll 0x00007fff1c170000 + 697db 
+KERNELBASE 0x00007fff19510000 + 6f909 
+libcef 0x00007ffde3fd0000 + 38f2017 
+libcef 0x00007ffde3fd0000 + 38f1f3c 
+libcef 0x00007ffde3fd0000 + 2e6de5d 
+libcef 0x00007ffde3fd0000 + 297f550 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>44060</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>win32u 0x00007fff19d60000 + ad84 
+libcef 0x00007ffde3fd0000 + 2978d41 
+libcef 0x00007ffde3fd0000 + 2978747 
+libcef 0x00007ffde3fd0000 + 2977e6a 
+libcef 0x00007ffde3fd0000 + 3418d4d 
+libcef 0x00007ffde3fd0000 + 2931a73 
+libcef 0x00007ffde3fd0000 + 295d0f4 
+libcef 0x00007ffde3fd0000 + 295d29a 
+libcef 0x00007ffde3fd0000 + 297f550 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>19704</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+libcef 0x00007ffde3fd0000 + 297e912 
+libcef 0x00007ffde3fd0000 + 4f95b1a 
+libcef 0x00007ffde3fd0000 + 4f966ae 
+libcef 0x00007ffde3fd0000 + 4f96298 
+libcef 0x00007ffde3fd0000 + 297f550 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>68652</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+libcef 0x00007ffde3fd0000 + 297e912 
+libcef 0x00007ffde3fd0000 + 4f95b1a 
+libcef 0x00007ffde3fd0000 + 4f96436 
+libcef 0x00007ffde3fd0000 + 4f96118 
+libcef 0x00007ffde3fd0000 + 297f550 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>40988</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+libcef 0x00007ffde3fd0000 + 297e912 
+libcef 0x00007ffde3fd0000 + 4f95b1a 
+libcef 0x00007ffde3fd0000 + 4f96436 
+libcef 0x00007ffde3fd0000 + 4f96258 
+libcef 0x00007ffde3fd0000 + 297f550 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>49784</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4d5bb 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4ff72 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>13668</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4d5bb 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4ff72 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>13364</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4d5bb 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4ff72 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>13376</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4d5bb 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4ff72 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>14324</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4d5bb 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4ff72 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>61480</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4d5bb 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4ff72 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>32904</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4d5bb 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4ff72 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>35952</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4d5bb 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4ff72 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>16556</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4d5bb 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4ff72 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>70452</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4d5bb 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4ff72 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>67336</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4d5bb 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4ff72 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>14952</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4d5bb 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4ff72 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>31924</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4d5bb 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4ff72 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>30904</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4d5bb 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4ff72 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>50076</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 850fe 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>42900</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 850fe 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>49320</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 850fe 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>56564</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 850fe 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>57088</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 850fe 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>53196</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 850fe 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>19084</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 850fe 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>67128</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 850fe 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>50392</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 850fe 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>59864</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 850fe 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>49244</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 850fe 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>31868</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 850fe 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>67020</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 850fe 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>24476</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 850fe 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28440</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 850fe 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>46368</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 850fe 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>45028</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 12b01d 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>50668</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 850fe 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>68772</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 850fe 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>37580</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 850fe 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>68888</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 850fe 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>8260</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 3c34ac 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>49576</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15ea6b 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 4d8226 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 15cf47 
+BuildPatchInstallerLib 0x00007ffe0bf70000 + 1581c1 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>43332</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0f34 
+KERNELBASE 0x00007fff19510000 + 56479 
+clr 0x000002327d100000 + 168aa6 
+clr 0x000002327d100000 + 16898c 
+clr 0x000002327d100000 + 168826 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>61240</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+clr 0x000002327d100000 + 27eca 
+clr 0x000002327d100000 + 27e6b 
+clr 0x000002327d100000 + 27dd3 
+clr 0x000002327d100000 + 2f7042 
+clr 0x000002327d100000 + 267e0 
+clr 0x000002327d100000 + 66fcb 
+clr 0x000002327d100000 + 66eef 
+clr 0x000002327d100000 + 66dbb 
+clr 0x000002327d100000 + 98c37 
+clr 0x000002327d100000 + 175f5a 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>39140</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0504 
+KERNELBASE 0x00007fff19510000 + 28e93 
+clr 0x000002327d100000 + 3a634d 
+clr 0x000002327d100000 + 175f5a 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>23436</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb12 0x0000023146990000 + 1dc65 
+UnrealEditor-ProceduralMeshComponentEditor 0x00000230ec0f0000 + 52080 
+Unknown 0x0000000000000000 + 3aa239f790 
+Unknown 0x0000000000000000 + 23000000000 
+Unknown 0x0000000000000000 + 45d4 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>26600</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb12 0x0000023146990000 + 1dc65 
+UnrealEditor-ProceduralMeshComponentEditor 0x00000230ec0f0000 + 52100 
+Unknown 0x0000000000000000 + 3aa279fa10 
+Unknown 0x0000000000000000 + 23000000000 
+Unknown 0x0000000000000000 + 45d8 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>44508</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb12 0x0000023146990000 + 1dc65 
+UnrealEditor-ProceduralMeshComponentEditor 0x00000230ec0f0000 + 51f80 
+Unknown 0x0000000000000000 + 3aa3a9f8c0 
+Unknown 0x0000000000000000 + 23000000000 
+Unknown 0x0000000000000000 + 45cc 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>42792</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb12 0x0000023146990000 + 1dc65 
+UnrealEditor-ProceduralMeshComponentEditor 0x00000230ec0f0000 + 52000 
+Unknown 0x0000000000000000 + 3aa3e9feb0 
+Unknown 0x0000000000000000 + 23000000000 
+Unknown 0x0000000000000000 + 45d0 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>1408</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb12 0x0000023146990000 + 1dc65 
+UnrealEditor-ProceduralMeshComponentEditor 0x00000230ec0f0000 + 51f00 
+Unknown 0x0000000000000000 + 3aa741fe70 
+Unknown 0x0000000000000000 + 23000000000 
+Unknown 0x0000000000000000 + 45c8 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>34224</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb12 0x0000023146990000 + 1dc65 
+UnrealEditor-ProceduralMeshComponentEditor 0x00000230ec0f0000 + 51e00 
+Unknown 0x0000000000000000 + 3aa781fe00 
+Unknown 0x0000000000000000 + 23000000000 
+Unknown 0x0000000000000000 + 45c0 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>35280</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb12 0x0000023146990000 + 1dc65 
+UnrealEditor-ProceduralMeshComponentEditor 0x00000230ec0f0000 + 51e80 
+Unknown 0x0000000000000000 + 3aa7c1fb90 
+Unknown 0x0000000000000000 + 23000000000 
+Unknown 0x0000000000000000 + 45c4 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>48088</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb12 0x0000023146990000 + 1dc65 
+UnrealEditor-ProceduralMeshComponentEditor 0x00000230ec0f0000 + 51d80 
+Unknown 0x0000000000000000 + 3aac49f8f0 
+Unknown 0x0000000000000000 + 23000000000 
+Unknown 0x0000000000000000 + 45bc 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>64768</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb12 0x0000023146990000 + 1dc65 
+UnrealEditor-ProceduralMeshComponentEditor 0x00000230ec0f0000 + 51b80 
+Unknown 0x0000000000000000 + 3aa841fe10 
+Unknown 0x0000000000000000 + 23000000000 
+Unknown 0x0000000000000000 + 45ac 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>33956</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb12 0x0000023146990000 + 1dc65 
+UnrealEditor-ProceduralMeshComponentEditor 0x00000230ec0f0000 + 51a80 
+Unknown 0x0000000000000000 + 3aac89f980 
+Unknown 0x0000000000000000 + 23000000000 
+Unknown 0x0000000000000000 + 45a4 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>65092</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb12 0x0000023146990000 + 1dc65 
+UnrealEditor-ProceduralMeshComponentEditor 0x00000230ec0f0000 + 51c80 
+Unknown 0x0000000000000000 + 3aa801fb40 
+Unknown 0x0000000000000000 + 23000000000 
+Unknown 0x0000000000000000 + 45b4 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>428</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb12 0x0000023146990000 + 1dc65 
+UnrealEditor-ProceduralMeshComponentEditor 0x00000230ec0f0000 + 51b00 
+Unknown 0x0000000000000000 + 3aad09fc30 
+Unknown 0x0000000000000000 + 23000000000 
+Unknown 0x0000000000000000 + 45a8 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>34260</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb12 0x0000023146990000 + 1dc65 
+UnrealEditor-ProceduralMeshComponentEditor 0x00000230ec0f0000 + 51c00 
+Unknown 0x0000000000000000 + 3aacc9fbb0 
+Unknown 0x0000000000000000 + 23000000000 
+Unknown 0x0000000000000000 + 45b0 
+Unknown 0x0000000000000000 + 4c 
+tbb12 0x0000023146990000 + 297c6 
+WINSTA 0x0000023106760000 + dae4500 
+Unknown 0x0000000000000000 + 58 
+Unknown 0x0000000000000000 + 58 
+UnrealEditor-ProceduralMeshComponentEditor 0x00000230ec0f0000 + 51c00 
+Unknown 0x0000000000000000 + 7ffe0385 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>10628</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb12 0x0000023146990000 + 1dc65 
+UnrealEditor-ProceduralMeshComponentEditor 0x00000230ec0f0000 + 51d00 
+Unknown 0x0000000000000000 + 3aad49faf0 
+Unknown 0x0000000000000000 + 23000000000 
+Unknown 0x0000000000000000 + 45b8 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>50244</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+tbb12 0x0000023146990000 + 1dc65 
+UnrealEditor-ProceduralMeshComponentEditor 0x00000230ec0f0000 + 51a00 
+Unknown 0x0000000000000000 + 3aae71fee0 
+Unknown 0x0000000000000000 + 23000000000 
+Unknown 0x0000000000000000 + 45a0 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>35192</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + d7cf7 
+UnrealEditor-Core 0x00007ffe88460000 + fd534 
+UnrealEditor-Core 0x00007ffe88460000 + cb0cf 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>68820</ThreadID>
+				<ThreadName>Background Worker (Standby #4)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + d6a8b 
+UnrealEditor-Core 0x00007ffe88460000 + fd5c8 
+UnrealEditor-Core 0x00007ffe88460000 + cb0cf 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>27868</ThreadID>
+				<ThreadName>Background Worker (Standby #5)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + d6a8b 
+UnrealEditor-Core 0x00007ffe88460000 + fd5c8 
+UnrealEditor-Core 0x00007ffe88460000 + cb0cf 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>64620</ThreadID>
+				<ThreadName>Background Worker (Standby #6)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-Core 0x00007ffe88460000 + de5c3 
+UnrealEditor-Core 0x00007ffe88460000 + d7cf7 
+UnrealEditor-Core 0x00007ffe88460000 + fd534 
+UnrealEditor-Core 0x00007ffe88460000 + cb0cf 
+UnrealEditor-Core 0x00007ffe88460000 + 2d7e23 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>49864</ThreadID>
+				<ThreadName>Background Worker (Standby #7)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+libcef 0x00007ffde3fd0000 + 297eb31 
+libcef 0x00007ffde3fd0000 + 4f95b29 
+libcef 0x00007ffde3fd0000 + 4f966ae 
+libcef 0x00007ffde3fd0000 + 4f96218 
+libcef 0x00007ffde3fd0000 + 297f550 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>45112</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0504 
+MSWSOCK 0x00007fff187d0000 + e38b 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>33672</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-AudioMixerCore 0x00007ffef6e00000 + 675b 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>38480</ThreadID>
+				<ThreadName>AudioMixerNullCallbackThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0f34 
+KERNELBASE 0x00007fff19510000 + 56479 
+xaudio2_9 0x00000230f2bf0000 + 6d25 
+xaudio2_9 0x00000230f2bf0000 + 20a72 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>45132</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-AudioMixerCore 0x00007ffef6e00000 + 6bc1 
+UnrealEditor-AudioMixerCore 0x00007ffef6e00000 + 6a70 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>18880</ThreadID>
+				<ThreadName>AudioMixerRenderThread(63)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a0464 
+KERNELBASE 0x00007fff19510000 + 3991e 
+UnrealEditor-Core 0x00007ffe88460000 + 6b98e7 
+UnrealEditor-OnlineSubsystem 0x00007ffe46820000 + d1be6 
+UnrealEditor-Core 0x00007ffe88460000 + 72c0ad 
+UnrealEditor-Core 0x00007ffe88460000 + 7235cf 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>51484</ThreadID>
+				<ThreadName>OnlineAsyncTaskThreadNull Context_143(64)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007fff1c170000 + a4034 
+ntdll 0x00007fff1c170000 + 3586e 
+KERNEL32 0x00007fff1a8e0000 + 1259d 
+ntdll 0x00007fff1c170000 + 5af38 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>34952</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+		</Threads>
+		<TimeOfCrash>638823773703380000</TimeOfCrash>
+		<bAllowToBeContacted>1</bAllowToBeContacted>
+		<CPUBrand>11th Gen Intel(R) Core(TM) i7-11700 @ 2.50GHz</CPUBrand>
+		<CrashReportClientVersion>1.0</CrashReportClientVersion>
+	</RuntimeProperties>
+	<PlatformProperties>
+		<PlatformIsRunningWindows>1</PlatformIsRunningWindows>
+		<PlatformIsRunningWine>false</PlatformIsRunningWine>
+		<IsRunningOnBattery>false</IsRunningOnBattery>
+		<DriveStats.Project.Name>C:/Program Files/Epic Games/UE_5.5/Engine/Binaries/Win64/</DriveStats.Project.Name>
+		<DriveStats.Project.Type>NVMe</DriveStats.Project.Type>
+		<DriveStats.Project.FreeSpaceKb>15337952</DriveStats.Project.FreeSpaceKb>
+		<DriveStats.PersistentDownload.Name>C:/Users/XxMex/AppData/Local/CrashReportClient/Saved/PersistentDownloadDir</DriveStats.PersistentDownload.Name>
+		<DriveStats.PersistentDownload.Type>NVMe</DriveStats.PersistentDownload.Type>
+		<DriveStats.PersistentDownload.FreeSpaceKb>15337952</DriveStats.PersistentDownload.FreeSpaceKb>
+		<PlatformCallbackResult>0</PlatformCallbackResult>
+		<CrashTrigger>0</CrashTrigger>
+	</PlatformProperties>
+	<EngineData>
+		<MatchingDPStatus>NoneNo errors</MatchingDPStatus>
+		<RHI.IntegratedGPU>false</RHI.IntegratedGPU>
+		<RHI.DriverDenylisted>false</RHI.DriverDenylisted>
+		<RHI.D3DDebug>false</RHI.D3DDebug>
+		<RHI.DRED>false</RHI.DRED>
+		<RHI.DREDMarkersOnly>false</RHI.DREDMarkersOnly>
+		<RHI.DREDContext>false</RHI.DREDContext>
+		<RHI.Aftermath>true</RHI.Aftermath>
+		<RHI.RHIName>D3D12</RHI.RHIName>
+		<RHI.AdapterName>NVIDIA GeForce RTX 3060</RHI.AdapterName>
+		<RHI.UserDriverVersion>572.70</RHI.UserDriverVersion>
+		<RHI.InternalDriverVersion>32.0.15.7270</RHI.InternalDriverVersion>
+		<RHI.DriverDate>3-3-2025</RHI.DriverDate>
+		<RHI.FeatureLevel>SM6</RHI.FeatureLevel>
+		<RHI.GPUVendor>NVIDIA</RHI.GPUVendor>
+		<RHI.DeviceId>2504</RHI.DeviceId>
+		<DeviceProfile.Name>WindowsEditor</DeviceProfile.Name>
+		<Platform.AppHasFocus>true</Platform.AppHasFocus>
+	</EngineData>
+	<GameData>
+</GameData>
+	<EnabledPlugins>
+		<Plugin>{
+&quot;Version&quot;: 53,
+&quot;VersionName&quot;: &quot;2025.0.3&quot;,
+&quot;FriendlyName&quot;: &quot;Bridge&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Chaos Cloth&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Chaos Visual Debugger&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Command Link Server&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Enhanced Input&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 3,
+&quot;VersionName&quot;: &quot;0.0.3&quot;,
+&quot;FriendlyName&quot;: &quot;Fab&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;FastBuild Controller&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Mesh Painting&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;RDG Insights&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;TraceUtilities&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;UBA Controller&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;World Metrics&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;XGE Controller&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Animation Sharing&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;CodeLite Integration&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 2,
+&quot;VersionName&quot;: &quot;2.0&quot;,
+&quot;FriendlyName&quot;: &quot;CLion Integration&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Dump GPU Services&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 14,
+&quot;VersionName&quot;: &quot;1.4&quot;,
+&quot;FriendlyName&quot;: &quot;Git&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;KDevelop Integration&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Linux Compiler-only Integration&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;10X Editor Integration&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Perforce&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;PIX on Windows GPU Capture Plugin&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 90,
+&quot;VersionName&quot;: &quot;1.9.0&quot;,
+&quot;FriendlyName&quot;: &quot;Plastic SCM&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Plugin Utilities&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Property Access Node&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 2,
+&quot;VersionName&quot;: &quot;1.7&quot;,
+&quot;FriendlyName&quot;: &quot;Rider Integration&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Subversion&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;RenderDoc Plugin&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Oodle Texture&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;UObject Example Plugin&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Visual Studio Code Integration&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Visual Studio Integration&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;XCode Integration&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Batch Renamer&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Automation Utilities&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1&quot;,
+&quot;FriendlyName&quot;: &quot;BackChannel&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;ChaosCaching&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Chaos Niagara&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;ChaosEditor&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;ChaosUserDataPT&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Chaos Solver&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;CharacterAI&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Editor DataflowGraph&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;TEDS: Editor Data Storage&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Editor Performance&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Editor Telemetry&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Fracture&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Full Body IK&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;GeometryFlow&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Geometry&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Localizable Message&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Low-level network trace Plugin&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Experimental Mesh Modeling Toolset&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;NFORDenoise&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Planar Cut&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Platform Cryptography Plugin&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Python Editor Script Plugin&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Skeletal Mesh Simplifier (Early Access)&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Studio Telemetry&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Tool Presets&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Actor Sequence (Experimental)&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Level Sequence Editor&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Sequencer Scripting&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Template Sequence&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;NNEDenoiser&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;NNERuntimeORT&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Niagara&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;NiagaraSimCaching&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Interchange Framework Assets&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Interchange Editor&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 2,
+&quot;VersionName&quot;: &quot;2.0&quot;,
+&quot;FriendlyName&quot;: &quot;Android Media Player&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Interchange Framework&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 2,
+&quot;VersionName&quot;: &quot;2.0&quot;,
+&quot;FriendlyName&quot;: &quot;AVF Media Player&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Image Sequence Media Player&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Media Compositing&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Media Player Editor&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 0,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Media Plate&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;WebM Video Player&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 2,
+&quot;VersionName&quot;: &quot;2.0&quot;,
+&quot;FriendlyName&quot;: &quot;WMF Media Player&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;UDP Messaging&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;TCP Messaging&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Interchange Tests&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Environment Query Editor&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;AISupport&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Paper2D&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 30100,
+&quot;VersionName&quot;: &quot;3.1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Animation Compression Library&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Animation Data&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Blendspace Motion Analysis&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Animation Modifier Library&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Control Rig&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Control Rig Modules&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.9&quot;,
+&quot;FriendlyName&quot;: &quot;Deformer Graph&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Control Rig Spline&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;IK Rig&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;2.0&quot;,
+&quot;FriendlyName&quot;: &quot;Live Link&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Engine Cameras&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Gameplay Cameras&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Camera Shake Previewer&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Oodle Network&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Asset Manager Editor&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Changelist Reviews&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Data Validation&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Color Grading&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 10,
+&quot;VersionName&quot;: &quot;10.2.5&quot;,
+&quot;FriendlyName&quot;: &quot;RigLogic Plugin v10.2.5&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Blueprint C++ Header Preview&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;CryptoKeys&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;EditorDebugTools&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Curve Editor Tools&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Facial Animation Bulk Importer&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Editor Scripting Utilities&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;GameplayTagsEditor&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;GeometryMode&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Material Analyzer&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Engine Asset Definitions&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Mac Graphics Switching&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Mesh LOD Toolset&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Modeling Tools Editor Mode&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Wizard for mobile packaging scenarios&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 2,
+&quot;VersionName&quot;: &quot;2.0&quot;,
+&quot;FriendlyName&quot;: &quot;Stylus &amp; Tablet Plugin&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;UMG Widget Preview&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Sequencer Anim Tools&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 2,
+&quot;VersionName&quot;: &quot;0.2&quot;,
+&quot;FriendlyName&quot;: &quot;UVEditor&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;SpeedTree Importer&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Proxy LOD Plugin (Experimental)&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Plugin Browser&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;World Partition HLOD Utilities&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Variant Manager Content&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Datasmith Content&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Variant Manager&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;EOS Shared&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Alembic Importer&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Online Services&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 131,
+&quot;VersionName&quot;: &quot;1.3.1&quot;,
+&quot;FriendlyName&quot;: &quot;glTF Exporter&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Online Subsystem&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Online Subsystem NULL&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Actor Layer Utilities&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Launcher Chunk Installer&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Android Device Profile Selector&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Online Subsystem Utils&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Android Runtime Permission&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Online Base&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;AndroidFileServer&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Android Movie Player&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Asset Tags&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Apple Movie Player&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Apple Image Utils&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;AudioWidgets&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Chunk Downloader&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Audio Synesthesia&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Audio Capture&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.9&quot;,
+&quot;FriendlyName&quot;: &quot;Compute Framework&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Cable Component&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;ArchVis Character&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Custom Mesh Component&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Example Device Profile Selector&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Geometry Processing&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Geometry Cache&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Google Cloud Messaging&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;GooglePAD&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 2,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Groom&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Linux Device Profile Selector&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Input Debugging&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Mobile Location Services Blueprints Library&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;IOS Device Profile Selector&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Mesh Modeling Toolset&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Mobile Patching Utilities&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;MetaSound&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;MsQuic Runtime Plugin&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Procedural Mesh Component&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Property Access Editor&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Resonance Audio&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Significance Manager&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;RigVM&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;SoundFields&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;StateTree&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Windows Movie Player&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Wave Tables&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;USD Core&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.1&quot;,
+&quot;FriendlyName&quot;: &quot;Synthesis and DSP Effects&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Windows Device Profile Selector&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Movie Player for WebM files&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Take Recorder&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.2&quot;,
+&quot;FriendlyName&quot;: &quot;Concert - Main&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;HoldoutComposite&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;XInput Device&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Light Mixer&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Object Mixer&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Portable Object File Data Source&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Online Subsystem iOS&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Online Subsystem GooglePlay&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Skeletal Mesh Editing Tools&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;BaseCharacterFXEditor&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Content Browser - File Data Source&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Content Browser - Class Data Source&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;MetaHuman SDK&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Content Browser - Asset Data Source&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;SQLite&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.2&quot;,
+&quot;FriendlyName&quot;: &quot;Concert Sync Core&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.2&quot;,
+&quot;FriendlyName&quot;: &quot;Concert Sync - Client&quot;
+}</Plugin>
+	</EnabledPlugins>
+</FGenericCrashContext>
